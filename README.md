@@ -1,5 +1,5 @@
 # Clinical Trial Analysis with Conformal Prediction and Risk Control
-
+**Try the live app:** https://connect.posit.cloud/tareqaldirawi/content/01a29f10-6bb7-fd96-fef8-0b00c6ff3e4b
 An R portfolio project connecting **randomized Phase II trial analysis** with **individual-outcome prediction** and **multilabel adverse-event risk control**. All patient data are simulated. The project demonstrates statistical programming, analysis planning, simulation evaluation, and interpretation of uncertainty.
 
 ## Questions addressed
