@@ -24,6 +24,20 @@ The efficacy simulation used 1,000 replications per scenario. Predictive experim
 
 Read the [results report](reports/results.md) for comparisons, uncertainty and limitations. [Reference CSVs](results/reference) and their provenance are committed so readers can inspect results without rerunning the simulations.
 
+## Interactive app
+
+An R Shiny app lets you change the design and see the operating characteristics update: sample size, treatment effect, residual SD and significance level. It reports power and type I error with Monte Carlo uncertainty, bias, RMSE and CI coverage, and draws a power curve. A second tab simulates one trial and produces the baseline, efficacy (ANCOVA) and adverse-event tables plus a figure, with CSV downloads.
+
+![Phase II trial simulator](reports/figures/shiny-app.png)
+
+Run it from the repository root (requires the `shiny` package):
+
+```r
+shiny::runApp("app")
+```
+
+The app uses the same functions as the analysis scripts (`R/operating_characteristics.R`). `tests/test_app.R` checks reproducibility, null rejection near alpha, the power curve, and a server smoke test, and confirms that `app/R/` matches `R/` (run `scripts/sync_app_functions.R` after editing those files).
+
 ## Run the project
 
 The analysis uses base/recommended R packages, with no extra R packages required. Open `clinical-trial-conformal.Rproj` in RStudio, then run:
